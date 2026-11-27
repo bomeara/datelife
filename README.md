@@ -106,16 +106,8 @@ devtools::install_github("phylotastic/datelife")
 
 ## Citing `datelife`
 
-If you use `datelife` for a publication, please cite the R package and
-the accompanying paper:
+If you use `datelife` for a publication, please cite the paper:
 
-<p>
-O’Meara B, Sanchez-Reyes L, Eastman J, Heath T, Wright A, Schliep K,
-Chamberlain S, Midford P, Harmon L, Brown J, Pennell M, Alfaro M (2023).
-<em>datelife: Scientific Data on Time of Lineage Divergence for Your
-Taxa</em>. R package version 0.7.1,
-<a href="https://doi.org/10.5281/zenodo.593938">https://doi.org/10.5281/zenodo.593938</a>.
-</p>
 <p>
 Sanchez-Reyes L, McTavish E, O’Meara B (2024). “DateLife: Leveraging Databases and Analytical Tools to Reveal the Dated Tree of Life.” <em>Systematic Biology</em>,
 <b>73</b>(2): 470-485.

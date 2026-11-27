@@ -32,14 +32,18 @@ authors2 <- c(person("Luna L.", "Sanchez-Reyes", email = "sanchez.reyes.luna@gma
               person("Brian", "O'Meara", email = "omeara.brian@gmail.com"))
 authors2_format <- paste(format(authors2, include = c("given", "family")), collapse = ", ")
 
-bibentry(bibtype = "Article",
-	title = "datelife: Leveraging databases and analytical tools to reveal the dated Tree of Life",
-  author = authors2,
-	journal = "bioRxiv",
-  year = "2022",
-	volume = "782094",
-	url = "https://doi.org/10.1101/782094",
-  textVersion = paste0(authors2_format, ". 2022. datelife: Leveraging databases and analytical tools to reveal the dated Tree of Life. bioRxiv 782094; doi: https://doi.org/10.1101/782094")
-  )
+bibentry(
+	bibtype = "Article",
+	title = "DateLife: Leveraging Databases and Analytical Tools to Reveal the Dated Tree of Life",
+	author = authors2,
+	journal = "Systematic Biology",
+	year = "2024",
+	volume = "73",
+	url = "https://doi.org/10.1093/sysbio/syae015",
+	textVersion = paste0(
+		authors2_format,
+		". 2024. DateLife: Leveraging Databases and Analytical Tools to Reveal the Dated Tree of Life.Systematic Biology, 73(2): 470-485. doi: https://doi.org/10.1093/sysbio/syae015"
+	)
+)
 
 citFooter("As datelife is continually evolving, you may want to cite its version number. Find it with 'help(package=datelife)'.")

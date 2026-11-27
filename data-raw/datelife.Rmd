@@ -34,13 +34,9 @@ on Open Tree of Life Database and on existing dating and analyzing tools to rapi
 generate de-novo hypothesis of time divergence of taxa.
 
 # Installation
-First, install `datelife` into your computer. You can install the stable version of the package from cran
+First, install `datelife` into your computer from the development version from github
 ```{r, eval = FALSE}
-install.packages("datelife")
-```
-or the development version from github
-```{r, eval = FALSE}
-devtools::install_github("phylotastic/datelife")
+devtools::install_github("bomeara/datelife")
 ```
 
 Now load the package into the R workspace.
