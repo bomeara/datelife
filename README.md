@@ -7,8 +7,8 @@
 # BADGES DEV
 install.packages("badger")
 library(badger)
-badge_github_actions("phylotastic/datelife")
-badge_cran_checks("phylotastic/datelife")
+badge_github_actions("bomeara/datelife")
+badge_cran_checks("bomeara/datelife")
 -->
 <!-- badges: start -->
 <!-- Stable status -->
@@ -21,14 +21,14 @@ downloads](https://cranlogs.r-pkg.org/badges/datelife)](https://www.r-pkg.org/pk
 <!-- Development status -->
 
 [![GitHub master branch package
-version](https://img.shields.io/github/r-package/v/phylotastic/datelife/master?color=y&label=GitHub%40master)](https://github.com/phylotastic/datelife)
+version](https://img.shields.io/github/r-package/v/bomeara/datelife/master?color=y&label=GitHub%40master)](https://github.com/bomeara/datelife)
 [![GitHub R-CMD-check
-Status](https://github.com/phylotastic/datelife/workflows/R-CMD-check/badge.svg)](https://github.com/phylotastic/datelife/actions/)
-[![codecov](https://codecov.io/gh/phylotastic/datelife/branch/master/graph/badge.svg)](https://app.codecov.io/gh/phylotastic/datelife)
+Status](https://github.com/bomeara/datelife/workflows/R-CMD-check/badge.svg)](https://github.com/bomeara/datelife/actions/)
+[![codecov](https://codecov.io/gh/bomeara/datelife/branch/master/graph/badge.svg)](https://app.codecov.io/gh/bomeara/datelife)
 [![Github Open
-Issues](https://img.shields.io/github/issues-raw/phylotastic/datelife.svg)](https://github.com/phylotastic/datelife/issues)
+Issues](https://img.shields.io/github/issues-raw/bomeara/datelife.svg)](https://github.com/bomeara/datelife/issues)
 [![Github Closed
-Issues](https://img.shields.io/github/issues-closed-raw/phylotastic/datelife.svg)](https://github.com/phylotastic/datelife/issues?q=is%3Aissue+is%3Aclosed)
+Issues](https://img.shields.io/github/issues-closed-raw/bomeara/datelife.svg)](https://github.com/bomeara/datelife/issues?q=is%3Aissue+is%3Aclosed)
 
 <!-- Funding -->
 
@@ -101,7 +101,7 @@ You can install `datelife`’s development version from its GitHub
 repository with:
 
 ``` r
-devtools::install_github("phylotastic/datelife")
+devtools::install_github("bomeara/datelife")
 ```
 
 ## Citing `datelife`
@@ -126,10 +126,10 @@ toBibtex(citation("datelife"))
 ## Feedback and Information for Developers
 
 We welcome and encourage to post a [GitHub
-issue](https://github.com/phylotastic/datelife/issues/new) with any
+issue](https://github.com/bomeara/datelife/issues/new) with any
 comments, ideas and questions about `datelife`’s software and website.
 If you want to contribute with code directly, we welcome and encourage
-[pull requests](https://github.com/phylotastic/datelife/pulls).
+[pull requests](https://github.com/bomeara/datelife/pulls).
 
 #### *Function documentation*:
 
@@ -175,7 +175,7 @@ covr::zero_coverage(cov)
 #### *Generating `datelife`’s hexsticker*:
 
 Code used to generate current `datelife`’s logo hexsticker is in
-[data-raw/hexsticker-current.R](https://github.com/phylotastic/datelife/blob/master/data-raw/hexsticker-current.R)
+[data-raw/hexsticker-current.R](https://github.com/bomeara/datelife/blob/master/data-raw/hexsticker-current.R)
 
 #### *Rendering the vignettes*:
 
