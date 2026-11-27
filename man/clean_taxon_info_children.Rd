@@ -2,7 +2,7 @@
 % Please edit documentation in R/opentree_taxonomy.R
 \name{clean_taxon_info_children}
 \alias{clean_taxon_info_children}
-\title{Identify, extract and clean taxonomic children names from a \code{\link[=taxonomy_taxon_info]{taxonomy_taxon_info()}}
+\title{Identify, extract and clean taxonomic children names from a \code{\link[rotl:taxonomy_taxon_info]{taxonomy_taxon_info()}}
 output.}
 \usage{
 clean_taxon_info_children(

@@ -11,23 +11,23 @@
 ## datelife v0.6.9
 
 - fix bug in
-  [`check_ott_input()`](http://phylotastic.org/datelife/reference/check_ott_input.md)
+  [`check_ott_input()`](https://bomeara.github.io/datelife/reference/check_ott_input.md)
 - fix bug in
-  [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md)
+  [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)
   when getting ott ids
 - use spaces instead of “\_” to run tnrs, avoids bug from
   [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)
   v3.0.14
 - faster and more accurate way to get study ids and tree ids from
   opentree API on
-  [`get_opentree_chronograms()`](http://phylotastic.org/datelife/reference/get_opentree_chronograms.md)
+  [`get_opentree_chronograms()`](https://bomeara.github.io/datelife/reference/get_opentree_chronograms.md)
   that have branch lengths in Myrs, no relative time.
 - update to chronogram database, now with 292 chronograms.
-- [`get_taxon_summary()`](http://phylotastic.org/datelife/reference/get_taxon_summary.md)
+- [`get_taxon_summary()`](https://bomeara.github.io/datelife/reference/get_taxon_summary.md)
   now manages case when `datelife_result` is empty; throws warning
   instead of criptic error.
 - better `testthat` suite for
-  [`datelife_search()`](http://phylotastic.org/datelife/reference/datelife_search.md)
+  [`datelife_search()`](https://bomeara.github.io/datelife/reference/datelife_search.md)
   inner functions.
 
 ## datelife v0.6.8
@@ -35,7 +35,7 @@
 CRAN release: 2023-06-19
 
 - fix bug in function
-  [`extract_calibrations_phylo()`](http://phylotastic.org/datelife/reference/extract_calibrations_phylo.md)
+  [`extract_calibrations_phylo()`](https://bomeara.github.io/datelife/reference/extract_calibrations_phylo.md)
 - update messages in `calibrations_match()`
 - add faster function to retrieve descendants
 - updates for new rotl version
@@ -46,7 +46,7 @@ CRAN release: 2023-06-19
 CRAN release: 2023-05-09
 
 - added vignette for bold data workflow
-- [`use_calibrations_bladj.matchedCalibrations()`](http://phylotastic.org/datelife/reference/use_calibrations_bladj.matchedCalibrations.md):
+- [`use_calibrations_bladj.matchedCalibrations()`](https://bomeara.github.io/datelife/reference/use_calibrations_bladj.matchedCalibrations.md):
   - can use a root age provided by the user
   - if there is no root age, provides a heavy warning and uses the age
     of the maximum calibration available plus one unit of standard
@@ -61,23 +61,23 @@ CRAN release: 2022-12-15
 - when congruification fails, return `NA` and produce a warning on
   functions that use
   [`geiger::congruify.phylo()`](https://rdrr.io/pkg/geiger/man/congruify.phylo.html):
-  - [`congruify_and_mrca_phylo()`](http://phylotastic.org/datelife/reference/congruify_and_mrca_phylo.md)
-  - [`extract_calibrations_phylo()`](http://phylotastic.org/datelife/reference/extract_calibrations_phylo.md)
-  - [`congruify_and_check()`](http://phylotastic.org/datelife/reference/congruify_and_check.md)
+  - [`congruify_and_mrca_phylo()`](https://bomeara.github.io/datelife/reference/congruify_and_mrca_phylo.md)
+  - [`extract_calibrations_phylo()`](https://bomeara.github.io/datelife/reference/extract_calibrations_phylo.md)
+  - [`congruify_and_check()`](https://bomeara.github.io/datelife/reference/congruify_and_check.md)
 - changes to
-  [`congruify_and_mrca_multiPhylo()`](http://phylotastic.org/datelife/reference/congruify_and_mrca_multiPhylo.md):
+  [`congruify_and_mrca_multiPhylo()`](https://bomeara.github.io/datelife/reference/congruify_and_mrca_multiPhylo.md):
   - filters out results of
-    [`congruify_and_mrca_phylo()`](http://phylotastic.org/datelife/reference/congruify_and_mrca_phylo.md)
+    [`congruify_and_mrca_phylo()`](https://bomeara.github.io/datelife/reference/congruify_and_mrca_phylo.md)
     that do not inherit `data.frame`; usually this happens when
     congruification fails
   - correctly assigns congruified `phy` as attribute
-- [`use_calibrations_bladj.matchedCalibrations()`](http://phylotastic.org/datelife/reference/use_calibrations_bladj.matchedCalibrations.md)
+- [`use_calibrations_bladj.matchedCalibrations()`](https://bomeara.github.io/datelife/reference/use_calibrations_bladj.matchedCalibrations.md)
   correctly uses `calibrations` argument
-- [`get_ott_children()`](http://phylotastic.org/datelife/reference/get_ott_children.md)
+- [`get_ott_children()`](https://bomeara.github.io/datelife/reference/get_ott_children.md)
   has error handling for when OpenTree APIs might be down, or there is
   no internet connection
 - various fixes to
-  [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md)
+  [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)
   *et al.* functions
 - added a new vignette for making datelife query functions (allows
   testing various functionalities)

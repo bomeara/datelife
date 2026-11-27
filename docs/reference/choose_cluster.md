@@ -1,7 +1,7 @@
-# Choose an ultrametric phylo object from [`cluster_patristicmatrix()`](http://phylotastic.org/datelife/reference/cluster_patristicmatrix.md) obtained with a particular clustering method, or the next best tree. If there are no ultrametric trees, it does not force them to be ultrametric.
+# Choose an ultrametric phylo object from [`cluster_patristicmatrix()`](https://bomeara.github.io/datelife/reference/cluster_patristicmatrix.md) obtained with a particular clustering method, or the next best tree. If there are no ultrametric trees, it does not force them to be ultrametric.
 
 Choose an ultrametric phylo object from
-[`cluster_patristicmatrix()`](http://phylotastic.org/datelife/reference/cluster_patristicmatrix.md)
+[`cluster_patristicmatrix()`](https://bomeara.github.io/datelife/reference/cluster_patristicmatrix.md)
 obtained with a particular clustering method, or the next best tree. If
 there are no ultrametric trees, it does not force them to be
 ultrametric.
@@ -17,7 +17,7 @@ choose_cluster(phycluster, clustering_method = "nj")
 - phycluster:
 
   An output from
-  [`cluster_patristicmatrix()`](http://phylotastic.org/datelife/reference/cluster_patristicmatrix.md)
+  [`cluster_patristicmatrix()`](https://bomeara.github.io/datelife/reference/cluster_patristicmatrix.md)
 
 - clustering_method:
 

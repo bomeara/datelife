@@ -18,13 +18,13 @@ cluster_patristicmatrix(patristic_matrix, variance_matrix = NULL)
 
   A variance matrix from a `datelifeResult` object, usually an output
   from
-  [`datelife_result_variance_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_variance_matrix.md).
+  [`datelife_result_variance_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_variance_matrix.md).
   Only used if `clustering_method = "mvr"`.
 
 ## Value
 
 A list of trees obtained with clustering methods detailed in
-[`patristic_matrix_to_phylo()`](http://phylotastic.org/datelife/reference/patristic_matrix_to_phylo.md).
+[`patristic_matrix_to_phylo()`](https://bomeara.github.io/datelife/reference/patristic_matrix_to_phylo.md).
 
 ## Details
 

@@ -1,8 +1,8 @@
-# Get indices of good matrices to apply Super Distance Matrix (SDM) method with [`make_sdm()`](http://phylotastic.org/datelife/reference/make_sdm.md).
+# Get indices of good matrices to apply Super Distance Matrix (SDM) method with [`make_sdm()`](https://bomeara.github.io/datelife/reference/make_sdm.md).
 
 Get indices of good matrices to apply Super Distance Matrix (SDM) method
 with
-[`make_sdm()`](http://phylotastic.org/datelife/reference/make_sdm.md).
+[`make_sdm()`](https://bomeara.github.io/datelife/reference/make_sdm.md).
 
 ## Usage
 

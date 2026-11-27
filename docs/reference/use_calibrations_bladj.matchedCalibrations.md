@@ -1,7 +1,7 @@
 # Use calibrations to date a topology with the BLADJ algorithm.
 
 The function prepares the input for BLADJ and calls
-[`make_bladj_tree()`](http://phylotastic.org/datelife/reference/make_bladj_tree.md)
+[`make_bladj_tree()`](https://bomeara.github.io/datelife/reference/make_bladj_tree.md)
 
 ## Usage
 
@@ -19,7 +19,7 @@ use_calibrations_bladj.matchedCalibrations(
 
   A `data.frame` of secondary calibrations for any pair of taxon names
   in `phy`, usually obtained with
-  [`get_all_calibrations()`](http://phylotastic.org/datelife/reference/get_all_calibrations.md).
+  [`get_all_calibrations()`](https://bomeara.github.io/datelife/reference/get_all_calibrations.md).
 
 - type:
 

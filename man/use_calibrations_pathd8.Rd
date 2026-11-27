@@ -29,7 +29,7 @@ A \code{phylo} object with branch lengths proportional to time.
 }
 \details{
 This function implements the \href{https://www2.math.su.se/PATHd8/}{PATHd8} algorithm
-described in Britton et al. (2007) \doi{10.1080/10635150701613783}, with \code{\link[geiger:geiger-internal]{geiger::PATHd8.phylo()}}.
+described in Britton et al. (2007) \doi{10.1080/10635150701613783}, with \code{\link[geiger:PATHd8.phylo]{geiger::PATHd8.phylo()}}.
 The function first attempts to use the given calibrations as fixed ages.
 If that fails (often due to conflict between calibrations), it will expand the
 range of the minimum age and maximum age and try again. And repeat.

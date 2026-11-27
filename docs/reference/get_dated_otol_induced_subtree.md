@@ -23,14 +23,11 @@ get_dated_otol_induced_subtree(input = NULL, ott_ids = NULL, ...)
   or
   [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)
   or
-  [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md).
+  [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md).
 
 - ...:
 
-  Arguments passed on to
-  [`check_ott_input`](http://phylotastic.org/datelife/reference/check_ott_input.md)
-
-  : 
+  Arguments to pass to check_ott_input
 
 ## Value
 

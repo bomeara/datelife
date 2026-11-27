@@ -1,9 +1,9 @@
-# Eliminates unmatched (NAs) and invalid taxa from a [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html) or [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md) output Useful to get ott ids to retrieve an induced synthetic Open Tree of Life. Needed because using `include_suppressed = FALSE` in [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html) does not drop all invalid taxa.
+# Eliminates unmatched (NAs) and invalid taxa from a [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html) or [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md) output Useful to get ott ids to retrieve an induced synthetic Open Tree of Life. Needed because using `include_suppressed = FALSE` in [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html) does not drop all invalid taxa.
 
 Eliminates unmatched (NAs) and invalid taxa from a
 [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)
 or
-[`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md)
+[`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md)
 output Useful to get ott ids to retrieve an induced synthetic Open Tree
 of Life. Needed because using `include_suppressed = FALSE` in
 [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)

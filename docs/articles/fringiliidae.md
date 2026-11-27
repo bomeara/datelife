@@ -16,10 +16,10 @@ interest.
 
 We will get all species names belonging to the family Fringillidae,
 using the flag `get_spp_from_taxon = TRUE` from the function
-[`datelife::make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md):
+[`datelife::make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md):
 
 \
-`dquery`` ``<-`` ``datelife``::`[`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)`(``input ``=`` ``"fringillidae"``,               `\
+`dquery`` ``<-`` ``datelife``::`[`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)`(``input ``=`` ``"fringillidae"``,               `\
 `                                   get_spp_from_taxon ``=`` ``TRUE``)`\
 \
 `#> ... Making a DateLife query.`\
@@ -63,7 +63,7 @@ Use your `datelifeQuery` object named `dquery` to search the chronogram
 database:
 
 \
-`dres`` ``<-`` ``datelife``::`[`get_datelife_result`](http://phylotastic.org/datelife/reference/get_datelife_result.md)`(``input ``=`` ``dquery``, cache ``=`` ``opentree_chronograms``)`\
+`dres`` ``<-`` ``datelife``::`[`get_datelife_result`](https://bomeara.github.io/datelife/reference/get_datelife_result.md)`(``input ``=`` ``dquery``, cache ``=`` ``opentree_chronograms``)`\
 \
 `#> ... Searching the chronogram database.`\
 `#> Search done!`\
@@ -121,7 +121,7 @@ source chronograms:
 What if you want to plot all your `datelifeResult` chronograms
 individually? What if you want a single tree summarizing all your source
 chronograms? The function
-[`datelife::summary.datelifeResult()`](http://phylotastic.org/datelife/reference/summary.datelifeResult.md)
+[`datelife::summary.datelifeResult()`](https://bomeara.github.io/datelife/reference/summary.datelifeResult.md)
 will get all types of summaries for you, so you can access them later:
 
 \
@@ -200,4 +200,4 @@ Or, by index position:
 `#> `\
 `#> Rooted; includes branch lengths.`
 
-### To see how different `datelife` queries are made, check out the next tutorial vignette: [Making a `datelife` query](http://phylotastic.org/datelife/articles/make_datelife_query.md).
+### To see how different `datelife` queries are made, check out the next tutorial vignette: [Making a `datelife` query](https://bomeara.github.io/datelife/articles/make_datelife_query.md).

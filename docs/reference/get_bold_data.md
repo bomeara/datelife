@@ -33,7 +33,7 @@ get_bold_data(
   A `datelifeQuery` object
 
   : An output from
-    [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+    [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 - marker:
 
@@ -43,7 +43,7 @@ get_bold_data(
 - ...:
 
   Arguments passed on to
-  [`get_otol_synthetic_tree`](http://phylotastic.org/datelife/reference/get_otol_synthetic_tree.md)
+  [`get_otol_synthetic_tree`](https://bomeara.github.io/datelife/reference/get_otol_synthetic_tree.md)
 
   `otol_version`
 
@@ -61,7 +61,7 @@ get_bold_data(
     or
     [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)
     or
-    [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md).
+    [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md).
 
 ## Value
 
@@ -71,7 +71,7 @@ proportional to relative substitution rate. If not enough BOLD sequences
 are available for the `input` taxon names, the function returns the
 topology given as `input`, or a synthetic Open Tree of Life for the
 taxon names given in `input`, obtained with
-[`get_otol_synthetic_tree()`](http://phylotastic.org/datelife/reference/get_otol_synthetic_tree.md).
+[`get_otol_synthetic_tree()`](https://bomeara.github.io/datelife/reference/get_otol_synthetic_tree.md).
 
 ## Details
 

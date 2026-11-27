@@ -1,8 +1,8 @@
-# Make a Super Distance Matrix (SDM) from a list of good matrices obtained with [`get_goodmatrices()`](http://phylotastic.org/datelife/reference/get_goodmatrices.md)
+# Make a Super Distance Matrix (SDM) from a list of good matrices obtained with [`get_goodmatrices()`](https://bomeara.github.io/datelife/reference/get_goodmatrices.md)
 
 Make a Super Distance Matrix (SDM) from a list of good matrices obtained
 with
-[`get_goodmatrices()`](http://phylotastic.org/datelife/reference/get_goodmatrices.md)
+[`get_goodmatrices()`](https://bomeara.github.io/datelife/reference/get_goodmatrices.md)
 
 ## Usage
 

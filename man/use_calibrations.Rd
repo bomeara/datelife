@@ -24,7 +24,7 @@ use_calibrations(
 \item{type}{The type of age to use as calibration. Options are "median", "mean", "min", or "max".}
 
 \item{...}{
-  Arguments passed on to \code{\link[=use_calibrations_pathd8]{use_calibrations_pathd8}}
+  Arguments passed on to \code{\link{use_calibrations_pathd8}}
   \describe{
     \item{\code{expand}}{How much to expand by each step to get consistent calibrations. Should be between 0 and 1.}
     \item{\code{giveup}}{How many expansions to try before giving up}

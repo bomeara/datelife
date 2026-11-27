@@ -23,7 +23,7 @@ get_ott_clade(input = NULL, ott_ids = NULL, ott_rank = "family")
   or
   [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)
   or
-  [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md).
+  [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md).
 
 - ott_rank:
 

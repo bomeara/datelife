@@ -24,11 +24,11 @@ by argument \code{file_path}.}
 
 \item{file_path}{Used if \code{write = TRUE}. A character vector of length 1 indicating
 the path to write the updated database ".Rdata" file to, excluding file name.
-Defaults to temporary directory obtained with \code{\link[base:tempfile]{base::tempdir()}} and formatted with
+Defaults to temporary directory obtained with \code{\link[base:tempdir]{base::tempdir()}} and formatted with
 \code{\link[base:file.path]{base::file.path()}}.}
 
 \item{...}{
-  Arguments passed on to \code{\link[=get_opentree_chronograms]{get_opentree_chronograms}}
+  Arguments passed on to \code{\link{get_opentree_chronograms}}
   \describe{
     \item{\code{max_tree_count}}{Default to "all", it gets all available chronograms. For testing purposes, a numeric value indicating the max number of trees to be cached.}
   }}

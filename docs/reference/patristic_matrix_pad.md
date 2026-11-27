@@ -1,7 +1,7 @@
 # Fill in empty cells in a patristic matrix for missing taxa.
 
 Used in:
-[`patristic_matrix_list_to_array()`](http://phylotastic.org/datelife/reference/patristic_matrix_list_to_array.md).
+[`patristic_matrix_list_to_array()`](https://bomeara.github.io/datelife/reference/patristic_matrix_list_to_array.md).
 
 ## Usage
 

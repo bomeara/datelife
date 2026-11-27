@@ -14,9 +14,9 @@ summarize_summary_matrix(summ_matrix)
 - summ_matrix:
 
   Any summary patristic distance matrix, such as the ones obtained with
-  [`datelife_result_sdm_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_sdm_matrix.md)
+  [`datelife_result_sdm_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_sdm_matrix.md)
   or
-  [`datelife_result_median_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_median_matrix.md).
+  [`datelife_result_median_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_median_matrix.md).
 
 ## Value
 

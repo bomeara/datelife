@@ -26,7 +26,7 @@ in separate data frames.}
 \doi{10.1080/10635150701613783}).}
 
 \item{...}{
-  Arguments passed on to \code{\link[=use_calibrations]{use_calibrations}}
+  Arguments passed on to \code{\link{use_calibrations}}
   \describe{
     \item{\code{type}}{The type of age to use as calibration. Options are "median", "mean", "min", or "max".}
   }}

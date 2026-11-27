@@ -25,7 +25,7 @@ in separate data frames.}
 \doi{10.1080/10635150701613783}).}
 
 \item{...}{
-  Arguments passed on to \code{\link[=make_datelife_query]{make_datelife_query}}
+  Arguments passed on to \code{\link{make_datelife_query}}
   \describe{
     \item{\code{use_tnrs}}{Whether to use Open Tree of Life's Taxonomic Name Resolution Service (TNRS)
 to process input taxon names. Default to \code{TRUE}, it corrects misspellings and

@@ -1,7 +1,7 @@
 # Convert a patristic matrix to a `phylo` object.
 
 Function `patristic_matrix_to_phylo` is used inside
-[`summarize_datelife_result()`](http://phylotastic.org/datelife/reference/summarize_datelife_result.md).
+[`summarize_datelife_result()`](https://bomeara.github.io/datelife/reference/summarize_datelife_result.md).
 
 ## Usage
 
@@ -72,7 +72,7 @@ patristic_matrix_to_phylo(
 
   A variance matrix from a `datelifeResult` object, usually an output
   from
-  [`datelife_result_variance_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_variance_matrix.md).
+  [`datelife_result_variance_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_variance_matrix.md).
   Only used if `clustering_method = "mvr"`.
 
 ## Value

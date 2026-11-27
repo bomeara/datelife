@@ -13,20 +13,20 @@ datelife_result_median(datelife_result, ...)
 - datelife_result:
 
   A `datelifeResult` object, usually an output of
-  [`get_datelife_result()`](http://phylotastic.org/datelife/reference/get_datelife_result.md).
+  [`get_datelife_result()`](https://bomeara.github.io/datelife/reference/get_datelife_result.md).
 
 - ...:
 
   Arguments passed on to
-  [`summary_matrix_to_phylo`](http://phylotastic.org/datelife/reference/summary_matrix_to_phylo.md)
+  [`summary_matrix_to_phylo`](https://bomeara.github.io/datelife/reference/summary_matrix_to_phylo.md)
 
   `summ_matrix`
 
   : Any summary patristic distance matrix, such as the ones obtained
     with
-    [`datelife_result_sdm_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_sdm_matrix.md)
+    [`datelife_result_sdm_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_sdm_matrix.md)
     or
-    [`datelife_result_median_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_median_matrix.md).
+    [`datelife_result_median_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_median_matrix.md).
 
   `total_distance`
 
@@ -73,7 +73,7 @@ datelife_result_median(datelife_result, ...)
   `datelife_query`
 
   : A `datelifeQuery` object, usually an output of
-    [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+    [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 ## Value
 

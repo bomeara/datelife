@@ -28,7 +28,7 @@ Life's database chronograms and other associated information.}
 Defaults to \code{FALSE}.}
 
 \item{...}{
-  Arguments passed on to \code{\link[=make_datelife_query]{make_datelife_query}}
+  Arguments passed on to \code{\link{make_datelife_query}}
   \describe{
     \item{\code{input}}{Taxon names as one of the following:
 \describe{

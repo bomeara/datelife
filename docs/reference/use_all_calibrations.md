@@ -27,7 +27,7 @@ use_all_calibrations(
 - calibrations:
 
   A `calibrations` object, an output of
-  [`get_all_calibrations()`](http://phylotastic.org/datelife/reference/get_all_calibrations.md).
+  [`get_all_calibrations()`](https://bomeara.github.io/datelife/reference/get_all_calibrations.md).
 
 - each:
 
@@ -47,7 +47,7 @@ use_all_calibrations(
 - ...:
 
   Arguments passed on to
-  [`use_calibrations`](http://phylotastic.org/datelife/reference/use_calibrations.md)
+  [`use_calibrations`](https://bomeara.github.io/datelife/reference/use_calibrations.md)
 
   `type`
 
@@ -64,12 +64,12 @@ time.
 If `phy` has no branch lengths, `dating_method` is ignores, and the
 function applies secondary calibrations to date the tree with the BLADJ
 algorithm. See
-[`make_bladj_tree()`](http://phylotastic.org/datelife/reference/make_bladj_tree.md)
+[`make_bladj_tree()`](https://bomeara.github.io/datelife/reference/make_bladj_tree.md)
 and
-[`use_calibrations_bladj()`](http://phylotastic.org/datelife/reference/use_calibrations_bladj.md).
+[`use_calibrations_bladj()`](https://bomeara.github.io/datelife/reference/use_calibrations_bladj.md).
 If `phy` has branch lengths, the function can use the PATHd8 algorithm.
 See
-[`use_calibrations_pathd8()`](http://phylotastic.org/datelife/reference/use_calibrations_pathd8.md).
+[`use_calibrations_pathd8()`](https://bomeara.github.io/datelife/reference/use_calibrations_pathd8.md).
 
 ## More
 

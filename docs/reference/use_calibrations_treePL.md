@@ -18,7 +18,7 @@ use_calibrations_treePL(phy, calibrations)
 
   A `data.frame` of secondary calibrations for any pair of taxon names
   in `phy`, usually obtained with
-  [`get_all_calibrations()`](http://phylotastic.org/datelife/reference/get_all_calibrations.md).
+  [`get_all_calibrations()`](https://bomeara.github.io/datelife/reference/get_all_calibrations.md).
 
 ## Value
 

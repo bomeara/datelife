@@ -14,7 +14,7 @@ datelife_result_sdm_matrix(datelife_result)
 - datelife_result:
 
   A `datelifeResult` object, usually an output of
-  [`get_datelife_result()`](http://phylotastic.org/datelife/reference/get_datelife_result.md).
+  [`get_datelife_result()`](https://bomeara.github.io/datelife/reference/get_datelife_result.md).
 
 ## Value
 

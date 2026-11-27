@@ -2,9 +2,9 @@
 
 The function searches DateLife's local database of phylogenetic trees
 with branch lengths proportional to time (chronograms) with
-[`datelife_search()`](http://phylotastic.org/datelife/reference/datelife_search.md),
+[`datelife_search()`](https://bomeara.github.io/datelife/reference/datelife_search.md),
 and extracts available node ages for each pair of given taxon names with
-[`extract_calibrations_phylo()`](http://phylotastic.org/datelife/reference/extract_calibrations_phylo.md).
+[`extract_calibrations_phylo()`](https://bomeara.github.io/datelife/reference/extract_calibrations_phylo.md).
 
 ## Usage
 
@@ -35,8 +35,8 @@ attributes(output)\$chronograms.
 ## Details
 
 The function calls
-[`datelife_search()`](http://phylotastic.org/datelife/reference/datelife_search.md)
+[`datelife_search()`](https://bomeara.github.io/datelife/reference/datelife_search.md)
 with `summary_format = "phylo_all"` to get all chronograms in the
 database containing at least two taxa in `input`, and generates a
 `phylo` or `multiPhylo` object object that will be passed to
-[`extract_calibrations_phylo()`](http://phylotastic.org/datelife/reference/extract_calibrations_phylo.md).
+[`extract_calibrations_phylo()`](https://bomeara.github.io/datelife/reference/extract_calibrations_phylo.md).

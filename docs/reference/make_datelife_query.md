@@ -34,7 +34,7 @@ make_datelife_query(
   Whether to use Open Tree of Life's Taxonomic Name Resolution Service
   (TNRS) to process input taxon names. Default to `TRUE`, it corrects
   misspellings and taxonomic name variations with
-  [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md),
+  [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md),
   a wrapper of
   [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html).
 
@@ -72,7 +72,7 @@ A `datelifeQuery` object, which is a list of three elements:
 ## Details
 
 It processes `phylo` objects and newick character string inputs with
-[`input_process()`](http://phylotastic.org/datelife/reference/input_process.md).
+[`input_process()`](https://bomeara.github.io/datelife/reference/input_process.md).
 If `input` is a `multiPhylo` object, only the first `phylo` element will
 be used. Similarly, if an `input` newick character string has multiple
 trees, only the first one will be used.

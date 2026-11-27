@@ -1,7 +1,7 @@
 # Are all desired taxa in the patristic matrix?
 
 `patristic_matrix_taxa_all_matching` is used inside:
-[`results_list_process()`](http://phylotastic.org/datelife/reference/results_list_process.md).
+[`results_list_process()`](https://bomeara.github.io/datelife/reference/results_list_process.md).
 
 ## Usage
 

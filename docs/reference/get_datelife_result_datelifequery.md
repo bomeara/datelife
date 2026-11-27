@@ -19,7 +19,7 @@ get_datelife_result_datelifequery(
 - datelife_query:
 
   A `datelifeQuery` object, usually an output of
-  [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+  [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 - partial:
 
@@ -41,7 +41,7 @@ get_datelife_result_datelifequery(
 - ...:
 
   Arguments passed on to
-  [`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)
+  [`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)
 
   `input`
 
@@ -62,7 +62,7 @@ get_datelife_result_datelifequery(
   : Whether to use Open Tree of Life's Taxonomic Name Resolution Service
     (TNRS) to process input taxon names. Default to `TRUE`, it corrects
     misspellings and taxonomic name variations with
-    [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md),
+    [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md),
     a wrapper of
     [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html).
 
@@ -88,6 +88,6 @@ A `datelifeResult` object – a named list of patristic matrices.
 
 If there is just one taxon name in `input$cleaned_names`, the function
 will run
-[`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md)
+[`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)
 setting `get_spp_from_taxon = TRUE`. The `datelifeQuery` used as input
 can be accessed with `attributes(datelifeResult)$query`.

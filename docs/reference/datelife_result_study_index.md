@@ -1,7 +1,7 @@
 # Find the index of relevant studies in a cached chronogram database.
 
 `datelife_result_study_index` is used in
-[`summarize_datelife_result()`](http://phylotastic.org/datelife/reference/summarize_datelife_result.md).
+[`summarize_datelife_result()`](https://bomeara.github.io/datelife/reference/summarize_datelife_result.md).
 
 ## Usage
 
@@ -14,7 +14,7 @@ datelife_result_study_index(datelife_result, cache = "opentree_chronograms")
 - datelife_result:
 
   A `datelifeResult` object, usually an output of
-  [`get_datelife_result()`](http://phylotastic.org/datelife/reference/get_datelife_result.md).
+  [`get_datelife_result()`](https://bomeara.github.io/datelife/reference/get_datelife_result.md).
 
 - cache:
 

@@ -10,7 +10,7 @@ datelife_result_median(datelife_result, ...)
 \item{datelife_result}{A \code{datelifeResult} object, usually an output of \code{\link[=get_datelife_result]{get_datelife_result()}}.}
 
 \item{...}{
-  Arguments passed on to \code{\link[=summary_matrix_to_phylo]{summary_matrix_to_phylo}}
+  Arguments passed on to \code{\link{summary_matrix_to_phylo}}
   \describe{
     \item{\code{summ_matrix}}{Any summary patristic distance matrix, such as the ones obtained with \code{\link[=datelife_result_sdm_matrix]{datelife_result_sdm_matrix()}} or \code{\link[=datelife_result_median_matrix]{datelife_result_median_matrix()}}.}
     \item{\code{total_distance}}{Whether the input \code{summ_matrix} stores total age distance

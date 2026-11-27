@@ -16,7 +16,7 @@ to the Open Tree of Life database.}
 Life database.}
 \item{update}{A character vector indicating the time when the database object
 was last updated.}
-\item{version}{A character vector indicating the datelife \code{\link[utils:packageDescription]{utils::packageVersion()}}
+\item{version}{A character vector indicating the datelife \code{\link[utils:packageVersion]{utils::packageVersion()}}
 when the database was last updated.}
 }
 }
@@ -32,7 +32,7 @@ Now storing >200 chronograms from Open Tree of Life
 \details{
 Generated with
 opentree_chronograms <- get_opentree_chronograms()
-opentree_chronograms$version <- '2023.12.30'
+opentree_chronograms$version <- '2026.09.06' # 6 September 2026
 usethis::use_data(opentree_chronograms, overwrite = T, compress = "xz")
 and updated with update_datelife_cache()
 }

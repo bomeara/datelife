@@ -15,7 +15,7 @@ summary(object, ...)
 - object:
 
   A `matchedCalibrations` object, usually an element of the output of
-  [`match_all_calibrations()`](http://phylotastic.org/datelife/reference/match_all_calibrations.md).
+  [`match_all_calibrations()`](https://bomeara.github.io/datelife/reference/match_all_calibrations.md).
 
 - ...:
 

@@ -35,12 +35,6 @@ One of the following:
 age from node ages in \code{summ_matrix}.}
 \item{"midpoint"}{It will use the mean of minimum age and maximum age.}
 }}
-
-\item{...}{
-  Arguments passed on to \code{\link[=summary_matrix_to_phylo_all]{summary_matrix_to_phylo_all}}
-  \describe{
-    \item{\code{}}{}
-  }}
 }
 \value{
 An ultrametric phylo object.

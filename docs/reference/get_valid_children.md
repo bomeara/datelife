@@ -23,7 +23,7 @@ get_valid_children(input = NULL, ott_ids = NULL, reference_taxonomy = "ncbi")
   or
   [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)
   or
-  [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md).
+  [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md).
 
 - reference_taxonomy:
 

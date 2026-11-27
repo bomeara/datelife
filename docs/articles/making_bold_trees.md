@@ -10,11 +10,11 @@ estimate of initial branch lengths.
 `datelife` does this by extracting DNA sequence data from BOLD.
 
 The function
-[`make_bold_otol_tree()`](http://phylotastic.org/datelife/reference/make_bold_otol_tree.md)
+[`make_bold_otol_tree()`](https://bomeara.github.io/datelife/reference/make_bold_otol_tree.md)
 does all the work:
 
 \
-[`make_bold_otol_tree`](http://phylotastic.org/datelife/reference/make_bold_otol_tree.md)`(``input ``=`` ``"Canis"``)`
+[`make_bold_otol_tree`](https://bomeara.github.io/datelife/reference/make_bold_otol_tree.md)`(``input ``=`` ``"Canis"``)`
 
 To exemplify how the function works under the hood, we will use a DNA
 sequence alignment data set provided in the `phangorn` package:

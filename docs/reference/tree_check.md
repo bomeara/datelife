@@ -19,7 +19,7 @@ tree_check(tree = NULL, ...)
 - ...:
 
   Arguments passed on to
-  [`phylo_check`](http://phylotastic.org/datelife/reference/phylo_check.md)
+  [`phylo_check`](https://bomeara.github.io/datelife/reference/phylo_check.md)
 
   `brlen`
 

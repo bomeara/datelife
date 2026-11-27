@@ -42,4 +42,4 @@ A list of five data sets.
 ## Details
 
 Generated with
-[`make_contributor_cache()`](http://phylotastic.org/datelife/reference/make_contributor_cache.md).
+[`make_contributor_cache()`](https://bomeara.github.io/datelife/reference/make_contributor_cache.md).

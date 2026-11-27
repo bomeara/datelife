@@ -24,7 +24,7 @@ starting or concatenated with \code{\link[=c]{c()}}.}
 used for branch length estimation. It searches "COI" marker by default.}
 
 \item{...}{
-  Arguments passed on to \code{\link[=get_otol_synthetic_tree]{get_otol_synthetic_tree}}
+  Arguments passed on to \code{\link{get_otol_synthetic_tree}}
   \describe{
     \item{\code{otol_version}}{Version of Open Tree of Life to use}
     \item{\code{resolve}}{Defaults to \code{TRUE}. Whether to resolve the tree at random or not.}

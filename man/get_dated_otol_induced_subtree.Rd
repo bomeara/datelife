@@ -13,11 +13,7 @@ get_dated_otol_induced_subtree(input = NULL, ott_ids = NULL, ...)
 numeric vector of ott ids obtained with \code{\link[rotl:taxonomy_taxon_info]{rotl::taxonomy_taxon_info()}} or
 \code{\link[rotl:tnrs_match_names]{rotl::tnrs_match_names()}} or \code{\link[=tnrs_match]{tnrs_match()}}.}
 
-\item{...}{
-  Arguments passed on to \code{\link[=check_ott_input]{check_ott_input}}
-  \describe{
-    \item{\code{}}{}
-  }}
+\item{...}{Arguments to pass to check_ott_input}
 }
 \value{
 A phylo object with edge length proportional to time in Myrs. It will return NA if any ott_id is invalid.

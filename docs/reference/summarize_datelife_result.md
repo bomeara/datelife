@@ -2,7 +2,7 @@
 
 Get different types of summaries from a `datelifeResult` object, an
 output from
-[`get_datelife_result()`](http://phylotastic.org/datelife/reference/get_datelife_result.md).
+[`get_datelife_result()`](https://bomeara.github.io/datelife/reference/get_datelife_result.md).
 This allows rapid processing of data. If you need a list of chronograms
 from your `datelifeResult` object, this is the function you are looking
 for.
@@ -26,12 +26,12 @@ summarize_datelife_result(
 - datelife_result:
 
   A `datelifeResult` object, usually an output of
-  [`get_datelife_result()`](http://phylotastic.org/datelife/reference/get_datelife_result.md).
+  [`get_datelife_result()`](https://bomeara.github.io/datelife/reference/get_datelife_result.md).
 
 - datelife_query:
 
   A `datelifeQuery` object, usually an output of
-  [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+  [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 - summary_format:
 

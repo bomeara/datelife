@@ -38,8 +38,8 @@ attributes(output)\$chronograms.
 ## Details
 
 The function takes a `datelifeResult` object and calls
-[`summarize_datelife_result()`](http://phylotastic.org/datelife/reference/summarize_datelife_result.md)
+[`summarize_datelife_result()`](https://bomeara.github.io/datelife/reference/summarize_datelife_result.md)
 with
 `summary_format = "phylo_all". This goes from a `datelifeResult`object to a`phylo`or`multiPhylo\`
 object that is passed to
-[`extract_calibrations_phylo()`](http://phylotastic.org/datelife/reference/extract_calibrations_phylo.md).
+[`extract_calibrations_phylo()`](https://bomeara.github.io/datelife/reference/extract_calibrations_phylo.md).

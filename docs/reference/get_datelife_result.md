@@ -39,7 +39,7 @@ get_datelife_result(
   A `datelifeQuery` object
 
   : An output from
-    [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+    [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 - partial:
 
@@ -61,14 +61,14 @@ get_datelife_result(
 - ...:
 
   Arguments passed on to
-  [`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)
+  [`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)
 
   `use_tnrs`
 
   : Whether to use Open Tree of Life's Taxonomic Name Resolution Service
     (TNRS) to process input taxon names. Default to `TRUE`, it corrects
     misspellings and taxonomic name variations with
-    [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md),
+    [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md),
     a wrapper of
     [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html).
 

@@ -1,12 +1,12 @@
 # Get secondary calibrations from a chronogram database for a set of given taxon names
 
 `get_all_calibrations` performs a
-[`datelife_search()`](http://phylotastic.org/datelife/reference/datelife_search.md)
+[`datelife_search()`](https://bomeara.github.io/datelife/reference/datelife_search.md)
 and gets divergence times (i.e., secondary calibrations) from a
 chronogram database for each taxon name pair given as `input`.
 
 `get_all_calibrations` performs a
-[`datelife_search()`](http://phylotastic.org/datelife/reference/datelife_search.md)
+[`datelife_search()`](https://bomeara.github.io/datelife/reference/datelife_search.md)
 and gets divergence times (i.e., secondary calibrations) from a
 chronogram database for each taxon name pair given as `input`.
 
@@ -37,7 +37,7 @@ get_all_calibrations(input = NULL, each = FALSE)
   A `datelifeQuery` object
 
   : An output from
-    [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+    [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 - each:
 

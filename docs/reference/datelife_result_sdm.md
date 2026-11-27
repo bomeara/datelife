@@ -14,7 +14,7 @@ datelife_result_sdm_phylo(datelife_result, weighting = "flat", ...)
 - datelife_result:
 
   A `datelifeResult` object, output of
-  [`get_datelife_result()`](http://phylotastic.org/datelife/reference/get_datelife_result.md).
+  [`get_datelife_result()`](https://bomeara.github.io/datelife/reference/get_datelife_result.md).
 
 - weighting:
 
@@ -36,7 +36,7 @@ datelife_result_sdm_phylo(datelife_result, weighting = "flat", ...)
 - ...:
 
   Arguments passed on to
-  [`summary_matrix_to_phylo`](http://phylotastic.org/datelife/reference/summary_matrix_to_phylo.md)
+  [`summary_matrix_to_phylo`](https://bomeara.github.io/datelife/reference/summary_matrix_to_phylo.md)
 
   `summ_matrix`
 
@@ -73,7 +73,7 @@ datelife_result_sdm_phylo(datelife_result, weighting = "flat", ...)
   `datelife_query`
 
   : A `datelifeQuery` object, output of
-    [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+    [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 ## Value
 

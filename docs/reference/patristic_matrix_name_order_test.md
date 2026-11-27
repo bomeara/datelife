@@ -1,7 +1,7 @@
 # Test the name order of a patristic matrix so that row and column labels are in alphabetical order.
 
 `patristic_matrix_name_order_test` is only used in
-[`patristic_matrix_list_to_array()`](http://phylotastic.org/datelife/reference/patristic_matrix_list_to_array.md).
+[`patristic_matrix_list_to_array()`](https://bomeara.github.io/datelife/reference/patristic_matrix_list_to_array.md).
 
 ## Usage
 

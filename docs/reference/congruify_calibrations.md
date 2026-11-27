@@ -21,12 +21,12 @@ congruify_calibrations(phy, chronograms, calibrations)
 - chronograms:
 
   A `phylo` or `multiPhylo` object, output of
-  [`datelife_search()`](http://phylotastic.org/datelife/reference/datelife_search.md).
+  [`datelife_search()`](https://bomeara.github.io/datelife/reference/datelife_search.md).
 
 - calibrations:
 
   A `calibrations` object, an output of
-  [`extract_calibrations_phylo()`](http://phylotastic.org/datelife/reference/extract_calibrations_phylo.md).
+  [`extract_calibrations_phylo()`](https://bomeara.github.io/datelife/reference/extract_calibrations_phylo.md).
 
 ## Value
 
@@ -36,7 +36,7 @@ A list of two elements:
 
   A `phylo` object with nodes renamed to match results of the mrca
   search. Nodes are renamed using
-  [`tree_add_nodelabels()`](http://phylotastic.org/datelife/reference/tree_add_nodelabels.md).
+  [`tree_add_nodelabels()`](https://bomeara.github.io/datelife/reference/tree_add_nodelabels.md).
 
 - matched_calibrations:
 

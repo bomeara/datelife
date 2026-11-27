@@ -72,7 +72,7 @@ You can also date a phylogenetic tree of your own making (or choosing one from t
 -->
 
 To learn more, please go to [`datelife`’s documentation
-website](http://phylotastic.org/datelife/index.html).
+website](https://bomeara.github.io/datelife/index.html).
 
 ## README topics:
 

@@ -13,12 +13,12 @@ get_taxon_summary(datelife_result = NULL, datelife_query = NULL)
 - datelife_result:
 
   A `datelifeResult` object, usually an output of
-  [`get_datelife_result()`](http://phylotastic.org/datelife/reference/get_datelife_result.md).
+  [`get_datelife_result()`](https://bomeara.github.io/datelife/reference/get_datelife_result.md).
 
 - datelife_query:
 
   A `datelifeQuery` object, usually an output of
-  [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+  [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 ## Value
 

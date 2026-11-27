@@ -35,7 +35,7 @@ Life's database chronograms and other associated information.}
 Defaults to \code{FALSE}.}
 
 \item{...}{
-  Arguments passed on to \code{\link[=make_datelife_query]{make_datelife_query}}
+  Arguments passed on to \code{\link{make_datelife_query}}
   \describe{
     \item{\code{use_tnrs}}{Whether to use Open Tree of Life's Taxonomic Name Resolution Service (TNRS)
 to process input taxon names. Default to \code{TRUE}, it corrects misspellings and

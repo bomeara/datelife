@@ -14,7 +14,7 @@ summarize_congruifiedCalibrations(congruified_calibrations, age_column)
 - congruified_calibrations:
 
   A `congruifiedCalibrations` object, output of
-  [`congruify_and_mrca_multiPhylo()`](http://phylotastic.org/datelife/reference/congruify_and_mrca_multiPhylo.md).
+  [`congruify_and_mrca_multiPhylo()`](https://bomeara.github.io/datelife/reference/congruify_and_mrca_multiPhylo.md).
 
 - age_column:
 

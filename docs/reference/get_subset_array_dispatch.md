@@ -1,7 +1,7 @@
 # Figure out which subset function to use.
 
 `get_subset_array_dispatch` is used inside
-[`get_datelife_result()`](http://phylotastic.org/datelife/reference/get_datelife_result.md)
+[`get_datelife_result()`](https://bomeara.github.io/datelife/reference/get_datelife_result.md)
 
 ## Usage
 

@@ -97,7 +97,7 @@ A `datelifeQuery` object, which is a list of four elements:
 ## Details
 
 It processes `phylo` objects and newick character string inputs with
-[`input_process()`](http://phylotastic.org/datelife/reference/input_process.md).
+[`input_process()`](https://bomeara.github.io/datelife/reference/input_process.md).
 If `input` is a `multiPhylo` object, only the first `phylo` element will
 be used. Similarly, if an `input` newick character string has multiple
 trees, only the first one will be used.

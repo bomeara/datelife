@@ -10,9 +10,9 @@ analysis, we can use programs like BLADJ or MrBayes that can smooth node
 ages in the absence of any genetic data.
 
 The function
-[`use_calibrations_bladj.matchedCalibrations()`](http://phylotastic.org/datelife/reference/use_calibrations_bladj.matchedCalibrations.md)
+[`use_calibrations_bladj.matchedCalibrations()`](https://bomeara.github.io/datelife/reference/use_calibrations_bladj.matchedCalibrations.md)
 takes the output of function
-[`get_all_calibrations()`](http://phylotastic.org/datelife/reference/get_all_calibrations.md):
+[`get_all_calibrations()`](https://bomeara.github.io/datelife/reference/get_all_calibrations.md):
 
 \
-[`make_bold_otol_tree`](http://phylotastic.org/datelife/reference/make_bold_otol_tree.md)`(``input ``=`` ``"Canis"``)`
+[`make_bold_otol_tree`](https://bomeara.github.io/datelife/reference/make_bold_otol_tree.md)`(``input ``=`` ``"Canis"``)`

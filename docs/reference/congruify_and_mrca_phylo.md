@@ -22,7 +22,7 @@ congruify_and_mrca_phylo(phy, source_chronogram, reference)
 - source_chronogram:
 
   A `phylo` object, output of
-  [`datelife_search()`](http://phylotastic.org/datelife/reference/datelife_search.md).
+  [`datelife_search()`](https://bomeara.github.io/datelife/reference/datelife_search.md).
 
 - reference:
 

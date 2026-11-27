@@ -1,9 +1,9 @@
 # Check input for usage in other `datelife` functions
 
-`check_ott_input is currently used in functions `[`get_ott_clade()`](http://phylotastic.org/datelife/reference/get_ott_clade.md),
-[`get_ott_children()`](http://phylotastic.org/datelife/reference/get_ott_children.md),
+`check_ott_input is currently used in functions `[`get_ott_clade()`](https://bomeara.github.io/datelife/reference/get_ott_clade.md),
+[`get_ott_children()`](https://bomeara.github.io/datelife/reference/get_ott_children.md),
 and
-[`get_otol_synthetic_tree()`](http://phylotastic.org/datelife/reference/get_otol_synthetic_tree.md).
+[`get_otol_synthetic_tree()`](https://bomeara.github.io/datelife/reference/get_otol_synthetic_tree.md).
 
 ## Usage
 
@@ -25,19 +25,19 @@ check_ott_input(input = NULL, ott_ids = NULL, ...)
   or
   [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)
   or
-  [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md).
+  [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md).
 
 - ...:
 
   Arguments passed on to
-  [`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)
+  [`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)
 
   `use_tnrs`
 
   : Whether to use Open Tree of Life's Taxonomic Name Resolution Service
     (TNRS) to process input taxon names. Default to `TRUE`, it corrects
     misspellings and taxonomic name variations with
-    [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md),
+    [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md),
     a wrapper of
     [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html).
 

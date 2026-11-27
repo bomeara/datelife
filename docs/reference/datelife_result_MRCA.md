@@ -1,7 +1,7 @@
-# Get a numeric vector of MRCAs from a `datelifeResult` object. Used in [`summarize_datelife_result()`](http://phylotastic.org/datelife/reference/summarize_datelife_result.md).
+# Get a numeric vector of MRCAs from a `datelifeResult` object. Used in [`summarize_datelife_result()`](https://bomeara.github.io/datelife/reference/summarize_datelife_result.md).
 
 Get a numeric vector of MRCAs from a `datelifeResult` object. Used in
-[`summarize_datelife_result()`](http://phylotastic.org/datelife/reference/summarize_datelife_result.md).
+[`summarize_datelife_result()`](https://bomeara.github.io/datelife/reference/summarize_datelife_result.md).
 
 ## Usage
 
@@ -14,7 +14,7 @@ datelife_result_MRCA(datelife_result, na_rm = TRUE)
 - datelife_result:
 
   A `datelifeResult` object, usually an output of
-  [`get_datelife_result()`](http://phylotastic.org/datelife/reference/get_datelife_result.md).
+  [`get_datelife_result()`](https://bomeara.github.io/datelife/reference/get_datelife_result.md).
 
 - na_rm:
 

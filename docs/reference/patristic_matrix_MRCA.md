@@ -1,7 +1,7 @@
-# Get time of MRCA from patristic matrix. Used in [`datelife_result_MRCA()`](http://phylotastic.org/datelife/reference/datelife_result_MRCA.md).
+# Get time of MRCA from patristic matrix. Used in [`datelife_result_MRCA()`](https://bomeara.github.io/datelife/reference/datelife_result_MRCA.md).
 
 Get time of MRCA from patristic matrix. Used in
-[`datelife_result_MRCA()`](http://phylotastic.org/datelife/reference/datelife_result_MRCA.md).
+[`datelife_result_MRCA()`](https://bomeara.github.io/datelife/reference/datelife_result_MRCA.md).
 
 ## Usage
 

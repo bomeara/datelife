@@ -2,12 +2,12 @@
 
 `datelife_use` gets secondary calibrations available for any pair of
 given taxon names, mined from the
-[opentree_chronograms](http://phylotastic.org/datelife/reference/opentree_chronograms.md)
+[opentree_chronograms](https://bomeara.github.io/datelife/reference/opentree_chronograms.md)
 object, congruifies them, and uses them to date a given tree topology
 with the algorithm defined in `dating_method`. If no tree topology is
 provided, it will attempt to get one for the given taxon names from Open
 Tree of Life synthetic tree, using
-[`make_bold_otol_tree()`](http://phylotastic.org/datelife/reference/make_bold_otol_tree.md).
+[`make_bold_otol_tree()`](https://bomeara.github.io/datelife/reference/make_bold_otol_tree.md).
 
 ## Usage
 
@@ -34,7 +34,7 @@ datelife_use(input = NULL, each = FALSE, dating_method = "bladj", ...)
   A `datelifeQuery` object
 
   : An output from
-    [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+    [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 - each:
 
@@ -54,14 +54,14 @@ datelife_use(input = NULL, each = FALSE, dating_method = "bladj", ...)
 - ...:
 
   Arguments passed on to
-  [`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)
+  [`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)
 
   `use_tnrs`
 
   : Whether to use Open Tree of Life's Taxonomic Name Resolution Service
     (TNRS) to process input taxon names. Default to `TRUE`, it corrects
     misspellings and taxonomic name variations with
-    [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md),
+    [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md),
     a wrapper of
     [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html).
 
@@ -88,10 +88,10 @@ time.
 
 If `input` is a vector of taxon names, the function will attempt to
 reconstruct a BOLD tree with
-[`make_bold_otol_tree()`](http://phylotastic.org/datelife/reference/make_bold_otol_tree.md)
+[`make_bold_otol_tree()`](https://bomeara.github.io/datelife/reference/make_bold_otol_tree.md)
 to get a tree with branch lengths. If it fails, it will get an Open Tree
 of Life synthetic tree topology. The function then calls
-[`use_calibrations()`](http://phylotastic.org/datelife/reference/use_calibrations.md).
+[`use_calibrations()`](https://bomeara.github.io/datelife/reference/use_calibrations.md).
 
 ## More
 

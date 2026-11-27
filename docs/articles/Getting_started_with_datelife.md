@@ -49,7 +49,7 @@ You can provide the taxon names as a character vector or as a single
 comma separated string of names. For example, running the following:
 
 \
-`datelife``::`[`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Delphinus_delphis"``,`\
+`datelife``::`[`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Delphinus_delphis"``,`\
 `                                        ``"Gallus gallus"``,`\
 `                                        ``"elephas Maximus"``,`\
 `                                        ``"felis_catus"``,`\
@@ -78,7 +78,7 @@ make_datelife_query output 1
 Gives the same result as running:
 
 \
-`datelife``::`[`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)`(``input ``=`` ``"Delphinus_delphis,`\
+`datelife``::`[`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)`(``input ``=`` ``"Delphinus_delphis,`\
 `                                       Gallus gallus,`\
 `                                       elephas Maximus,`\
 `                                       felis_catus,`\
@@ -115,7 +115,7 @@ a newick string:
 
 \
 `newick`` ``<-`` ``"((Elephas_maximus,(Homo_sapiens,(Delphinus_delphis, Felis_silvestris))), Gallus_gallus);"`\
-`datelife``::`[`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)`(``input ``=`` ``newick``)`
+`datelife``::`[`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)`(``input ``=`` ``newick``)`
 
 make_datelife_query output 3
 
@@ -150,7 +150,7 @@ the function `read.tree` from the `ape` package:
 
 \
 `phylo`` ``<-`` ``ape``::`[`read.tree`](https://rdrr.io/pkg/ape/man/read.tree.html)`(``text ``=`` ``newick``)`\
-`datelife``::`[`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)`(``input ``=`` ``phylo``)`
+`datelife``::`[`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)`(``input ``=`` ``phylo``)`
 
 make_datelife_query output 4
 
@@ -181,7 +181,7 @@ make_datelife_query output 4
 Now save your `datelifeQuery` as an object for the next section:
 
 \
-`my_datelife_query`` ``<-`` ``datelife``::`[`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)`(``input ``=`` ``phylo``)`\
+`my_datelife_query`` ``<-`` ``datelife``::`[`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)`(``input ``=`` ``phylo``)`\
 `#> ... Making a DateLife query.`\
 `#> ... Phylo-processing 'input'.`\
 `#> 'input' is a phylogeny and it is correctly formatted.`\
@@ -194,7 +194,7 @@ through the `datelife` chronogram database to find all chronograms
 matching at least two taxon names:
 
 \
-`datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``)`
+`datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``)`
 
 datelife_search default output
 
@@ -234,7 +234,7 @@ choose from:
 original chronograms matching your search:
 
 \
-`citations`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`citations`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"citations"``)`
 
 datelife_search output “citations”
@@ -328,7 +328,7 @@ datelife_search output “citations”
 organisms of interest:
 
 \
-`mrca`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`mrca`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"mrca"``)`
 
 datelife_search output “mrca”
@@ -430,7 +430,7 @@ datelife_search output “mrca”
 `summary_format = "newick_all"`
 
 \
-`newick_all`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`newick_all`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"newick_all"``)`
 
 datelife_search output “newick_all”
@@ -530,7 +530,7 @@ datelife_search output “newick_all”
 `summary_format = "newick_sdm"`
 
 \
-`newick_sdm`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`newick_sdm`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"newick_sdm"``)`
 
 datelife_search output “newick_sdm”
@@ -540,7 +540,7 @@ datelife_search output “newick_sdm”
 `summary_format = "newick_median"`
 
 \
-`newick_median`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`newick_median`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"newick_median"``)`
 
 datelife_search output “newick_median”
@@ -641,7 +641,7 @@ datelife_search output “newick_median”
 `summary_format = "phylo_sdm"`
 
 \
-`phylo_sdm`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`phylo_sdm`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"phylo_sdm"``)`
 
 datelife_search output
@@ -651,7 +651,7 @@ datelife_search output
 `summary_format = "phylo_median"`
 
 \
-`phylo_median`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`phylo_median`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"phylo_median"``)`
 
 datelife_search output “phylo_median”
@@ -691,7 +691,7 @@ datelife_search output “phylo_median”
 `summary_format = "phylo_all"`
 
 \
-`phylo_all`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`phylo_all`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"phylo_all"``)`
 
 datelife_search output “phylo_all”
@@ -720,7 +720,7 @@ datelife_search output “phylo_all”
 `summary_format = "phylo_biggest"`
 
 \
-`phylo_biggest`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`phylo_biggest`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"phylo_biggest"``)`
 
 datelife_search output “phylo_biggest”
@@ -758,7 +758,7 @@ datelife_search output “phylo_biggest”
 cns be open and read with any web browser.
 
 \
-`html`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`html`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"html"``)`
 
 datelife_search output “html”
@@ -846,7 +846,7 @@ datelife_search output “html”
 `summary_format = "data_frame"`
 
 \
-`data_frame`` ``<-`` ``datelife``::`[`datelife_search`](http://phylotastic.org/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
+`data_frame`` ``<-`` ``datelife``::`[`datelife_search`](https://bomeara.github.io/datelife/reference/datelife_search.md)`(``input ``=`` ``my_datelife_query``,`\
 `                          summary_format ``=`` ``"data_frame"``)`
 
 datelife_search output “data_frame”
@@ -881,4 +881,4 @@ datelife_search output “data_frame”
 `#> 3                                                               ((Felis_silvestris:89.8,Delphinus_delphis:89.8):21,Elephas_maximus:110.8);`\
 `#> 4 ((Elephas_maximus:105.009658,(Felis_silvestris:78.392518,Delphinus_delphis:78.392517):26.617141):215.5141645,Gallus_gallus:320.5238235);`
 
-### To see an application of these functions in a case study, check out the next tutorial vignette: [Case Study: the true finches](http://phylotastic.org/datelife/articles/fringiliidae.md).
+### To see an application of these functions in a case study, check out the next tutorial vignette: [Case Study: the true finches](https://bomeara.github.io/datelife/articles/fringiliidae.md).

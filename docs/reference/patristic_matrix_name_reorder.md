@@ -1,7 +1,7 @@
 # Reorder a matrix so that row and column labels are in alphabetical order.
 
 `patristic_matrix_name_reorder` is only used in:
-[`patristic_matrix_pad()`](http://phylotastic.org/datelife/reference/patristic_matrix_pad.md).
+[`patristic_matrix_pad()`](https://bomeara.github.io/datelife/reference/patristic_matrix_pad.md).
 
 ## Usage
 

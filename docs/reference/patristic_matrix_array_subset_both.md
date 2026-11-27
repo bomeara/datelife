@@ -1,7 +1,7 @@
 # Are all desired taxa in the patristic matrix array?
 
 `patristic_matrix_array_subset_both` is used inside
-[`get_subset_array_dispatch()`](http://phylotastic.org/datelife/reference/get_subset_array_dispatch.md).
+[`get_subset_array_dispatch()`](https://bomeara.github.io/datelife/reference/get_subset_array_dispatch.md).
 
 ## Usage
 

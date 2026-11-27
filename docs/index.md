@@ -29,15 +29,15 @@ the website is not live at the moment, apologies.
 
 - [Local installation](#local-installation-of-the-datelife-r-package)
 - [Getting
-  started](http://phylotastic.org/docs/articles/Getting_started_with_datelife.md)
+  started](https://bomeara.github.io/docs/articles/Getting_started_with_datelife.md)
 - [Case Study: the true
-  finches](http://phylotastic.org/docs/articles/fringiliidae.md)
+  finches](https://bomeara.github.io/docs/articles/fringiliidae.md)
 - [Making a `datelife`
-  query](http://phylotastic.org/docs/articles/make_datelife_query.md)
+  query](https://bomeara.github.io/docs/articles/make_datelife_query.md)
 - [Estimating initial branch
-  lengths](http://phylotastic.org/docs/articles/making_bold_trees.md)
+  lengths](https://bomeara.github.io/docs/articles/making_bold_trees.md)
 - [Function
-  documentation](http://phylotastic.org/docs/reference/index.md)
+  documentation](https://bomeara.github.io/docs/reference/index.md)
 
 ## Local installation of the `datelife` R package
 

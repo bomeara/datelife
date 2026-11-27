@@ -6,7 +6,7 @@
 To query DateLife’s chronogram database, taxon names provided as input
 are processed and matched to the Open Tree of Life taxonomy (OTT). This
 is done with the function
-[`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+[`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 Next, we present some usage examples of this function.
 
@@ -15,7 +15,7 @@ Next, we present some usage examples of this function.
 We can process a single taxon:
 
 \
-`query1`` ``<-`` `[`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)`(``input ``=`` ``"Canis"``)`\
+`query1`` ``<-`` `[`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)`(``input ``=`` ``"Canis"``)`\
 `#> ---> Phylo-processing 'input'.`\
 `#> * 'input' is not a phylogeny.`\
 `#> ---> Making a DateLife query.`\
@@ -27,7 +27,7 @@ We can process a single taxon:
 Or several taxon names:
 
 \
-`query10`` ``<-`` `[`make_datelife_query`](http://phylotastic.org/datelife/reference/make_datelife_query.md)`(``input ``=`` `[`rep`](https://rdrr.io/r/base/rep.html)`(``"Canis"``, ``10``)``)`\
+`query10`` ``<-`` `[`make_datelife_query`](https://bomeara.github.io/datelife/reference/make_datelife_query.md)`(``input ``=`` `[`rep`](https://rdrr.io/r/base/rep.html)`(``"Canis"``, ``10``)``)`\
 `#> ---> Phylo-processing 'input'.`\
 `#> * 'input' is not a phylogeny.`\
 `#> ---> Making a DateLife query.`\
@@ -59,7 +59,7 @@ In any case, the output is a list:
 The function returns `NA` as taxonomic id for the missing name:
 
 \
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Canis"``, ``"werewolf"``, ``"jupiter"``)``)`\
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Canis"``, ``"werewolf"``, ``"jupiter"``)``)`\
 `#> ---> Phylo-processing 'input'.`\
 `#> * 'input' is not a phylogeny.`\
 `#> ---> Runnning TNRS to match input names to reference taxonomy (OTT).`\
@@ -86,7 +86,7 @@ The function returns `NA` as taxonomic id for the missing name:
 ### Subspecies can also be searched
 
 \
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` ``"Canis mesomelas elongae"``)`\
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` ``"Canis mesomelas elongae"``)`\
 `#> ---> Phylo-processing 'input'.`\
 `#> * 'input' is not a phylogeny.`\
 `#> ---> Runnning TNRS to match input names to reference taxonomy (OTT).`\
@@ -107,7 +107,7 @@ The function returns `NA` as taxonomic id for the missing name:
 `#> [1] "datelifeQuery"`\
 \
 `all_subspecies`` ``<-`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Canis mesomelas elongae"``, ``"Canis mesomelas elongae"``)`\
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` ``all_subspecies``)`\
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` ``all_subspecies``)`\
 `#> ---> Phylo-processing 'input'.`\
 `#> * 'input' is not a phylogeny.`\
 `#> ---> Runnning TNRS to match input names to reference taxonomy (OTT).`\
@@ -128,7 +128,7 @@ The function returns `NA` as taxonomic id for the missing name:
 `#> [1] "datelifeQuery"`\
 \
 `one_subspecies`` ``<-`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Canis mesomelas elongae"``, ``"Canis adustus"``, ``"Lycalopex fulvipes"``)`\
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` ``one_subspecies``)`\
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` ``one_subspecies``)`\
 `#> ---> Phylo-processing 'input'.`\
 `#> * 'input' is not a phylogeny.`\
 `#> ---> Runnning TNRS to match input names to reference taxonomy (OTT).`\
@@ -161,7 +161,7 @@ For example, when referring to the grass, TNRS chooses the correct taxon
 id:
 
 \
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Aotus"``, ``"Poa"``, ``"Arabidopsis"``)``)`\
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Aotus"``, ``"Poa"``, ``"Arabidopsis"``)``)`\
 `#> ---> Phylo-processing 'input'.`\
 `#> * 'input' is not a phylogeny.`\
 `#> ---> Runnning TNRS to match input names to reference taxonomy (OTT).`\
@@ -186,7 +186,7 @@ id:
 But when referring to the monkey, TNRS still chooses the grass:
 
 \
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Aotus"``, ``"Insulacebus"``, ``"Microcebus"``)``)`\
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Aotus"``, ``"Insulacebus"``, ``"Microcebus"``)``)`\
 `#> ---> Phylo-processing 'input'.`\
 `#> * 'input' is not a phylogeny.`\
 `#> ---> Runnning TNRS to match input names to reference taxonomy (OTT).`\
@@ -214,14 +214,14 @@ want, we can specify a “taxonomic context”:
 \
 `rotl``::`[`tnrs_contexts`](https://docs.ropensci.org/rotl/reference/tnrs_contexts.html)`(``)`\
 \
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Aotus"``, ``"Insulacebus"``, ``"Microcebus"``)``, context_name ``=`` ``"Mammals"``)`
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Aotus"``, ``"Insulacebus"``, ``"Microcebus"``)``, context_name ``=`` ``"Mammals"``)`
 
 ### Making a query from an inclusive taxonomic group
 
 You can run it for one taxon name only:
 
 \
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` ``"Canis"``,`\
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` ``"Canis"``,`\
 `                     get_spp_from_taxon ``=`` ``TRUE``,`\
 `                     reference_taxonomy ``=`` ``"ott"``)`\
 `#> ---> Phylo-processing 'input'.`\
@@ -319,7 +319,7 @@ You can run it for one taxon name only:
 Or two or more:
 
 \
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Canis"``, ``"Elephas"``)``,`\
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Canis"``, ``"Elephas"``)``,`\
 `                     get_spp_from_taxon ``=`` ``TRUE``,`\
 `                     reference_taxonomy ``=`` ``"ott"``)`\
 `#> ---> Phylo-processing 'input'.`\
@@ -435,7 +435,7 @@ Or two or more:
 Sometimes, only some input taxon names are inclusive:
 
 \
-[`make_datelife_query2`](http://phylotastic.org/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Mus"``, ``"Mus musculus"``)``,`\
+[`make_datelife_query2`](https://bomeara.github.io/datelife/reference/make_datelife_query2.md)`(``input ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Mus"``, ``"Mus musculus"``)``,`\
 `                     get_spp_from_taxon ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``TRUE``, ``FALSE``)``,`\
 `                     reference_taxonomy ``=`` ``"ott"``)`\
 `#> ---> Phylo-processing 'input'.`\
@@ -650,24 +650,24 @@ Sometimes, only some input taxon names are inclusive:
 ### The function `get_opentree_species()`
 
 The function
-[`get_opentree_species()`](http://phylotastic.org/datelife/reference/get_opentree_species.md)
+[`get_opentree_species()`](https://bomeara.github.io/datelife/reference/get_opentree_species.md)
 works under the hood to extract species names within a given taxonomic
 group.
 
 This is how it fails:
 
 \
-[`get_opentree_species`](http://phylotastic.org/datelife/reference/get_opentree_species.md)`(``)`\
+[`get_opentree_species`](https://bomeara.github.io/datelife/reference/get_opentree_species.md)`(``)`\
 `#> * Both 'taxon_name' and 'ott_id' arguments are missing.`\
 `#> Please provide at least one - returning NA.`\
 `#> [1] NA`\
 \
-[`get_opentree_species`](http://phylotastic.org/datelife/reference/get_opentree_species.md)`(``taxon_name ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Canis"``, ``"Elephas"``)``)`\
+[`get_opentree_species`](https://bomeara.github.io/datelife/reference/get_opentree_species.md)`(``taxon_name ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``"Canis"``, ``"Elephas"``)``)`\
 `#> This function can only process one taxon name at a time.`\
 `#> Please provide just one taxon name - returning NA.`\
 `#> [1] NA`\
 \
-[`get_opentree_species`](http://phylotastic.org/datelife/reference/get_opentree_species.md)`(``ott_id ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``372706``, ``541927``)``)`\
+[`get_opentree_species`](https://bomeara.github.io/datelife/reference/get_opentree_species.md)`(``ott_id ``=`` `[`c`](https://rdrr.io/r/base/c.html)`(``372706``, ``541927``)``)`\
 `#> This function can only process one OTT id at a time.`\
 `#> Please provide just one OTT id number - returning NA.`\
 `#> [1] NA`\
@@ -679,7 +679,7 @@ By default, it only return species that are in OpenTree’s synthetic
 tree:
 
 \
-[`get_opentree_species`](http://phylotastic.org/datelife/reference/get_opentree_species.md)`(``taxon_name ``=`` ``"Canis"``)`\
+[`get_opentree_species`](https://bomeara.github.io/datelife/reference/get_opentree_species.md)`(``taxon_name ``=`` ``"Canis"``)`\
 `#> ---> Obtaining taxonomic info for all children within OTT taxon, genus 'Canis' (input name = Canis), with OTT id number = 372706.`\
 `#> * Found the following taxonomic ranks: species, subspecies, no rank - terminal, no rank.`\
 `#> * There are 21 subspecies.`\
@@ -762,7 +762,7 @@ You can override that behaviour and get all species by setting
 `synth_tree_only = FALSE`:
 
 \
-[`get_opentree_species`](http://phylotastic.org/datelife/reference/get_opentree_species.md)`(``taxon_name ``=`` ``"Canis"``, synth_tree_only ``=`` ``FALSE``)`\
+[`get_opentree_species`](https://bomeara.github.io/datelife/reference/get_opentree_species.md)`(``taxon_name ``=`` ``"Canis"``, synth_tree_only ``=`` ``FALSE``)`\
 `#> ---> Obtaining taxonomic info for all children within OTT taxon, genus 'Canis' (input name = Canis), with OTT id number = 372706.`\
 `#> * Found the following taxonomic ranks: species, subspecies, no rank - terminal, no rank.`\
 `#> * There are 21 subspecies.`\
@@ -860,7 +860,7 @@ You can override that behaviour and get all species by setting
 If you know the OTT id of your group, you can use it:
 
 \
-[`get_opentree_species`](http://phylotastic.org/datelife/reference/get_opentree_species.md)`(``ott_id ``=`` ``541927``)`\
+[`get_opentree_species`](https://bomeara.github.io/datelife/reference/get_opentree_species.md)`(``ott_id ``=`` ``541927``)`\
 `#> ---> Obtaining taxonomic data from lineages within genus 'Elephas' with OTT id number = 541927.`\
 `#> * Found the following taxonomic ranks: subspecies, no rank, no rank - terminal, species.`\
 `#> * There are 5 subspecies.`\
@@ -880,7 +880,7 @@ If you know the OTT id of your group, you can use it:
 `#>                 7654246                  541928`
 
 \
-[`get_opentree_species`](http://phylotastic.org/datelife/reference/get_opentree_species.md)`(``ott_id ``=`` ``541927``, synth_tree_only ``=`` ``FALSE``)`\
+[`get_opentree_species`](https://bomeara.github.io/datelife/reference/get_opentree_species.md)`(``ott_id ``=`` ``541927``, synth_tree_only ``=`` ``FALSE``)`\
 `#> ---> Obtaining taxonomic data from lineages within genus 'Elephas' with OTT id number = 541927.`\
 `#> * Found the following taxonomic ranks: subspecies, no rank, no rank - terminal, species.`\
 `#> * There are 5 subspecies.`\
@@ -912,7 +912,7 @@ To get species for multiple (more than one) taxon names:
 `# then it can replace code inside datelife_query_get_spp, section # getting species`\
 `species_list`` ``<-`` `[`lapply`](https://rdrr.io/r/base/lapply.html)`(``ott_ids``,`\
 `                       ``function``(``x``)`` ``{`\
-`                         ``datelife``::`[`get_opentree_species`](http://phylotastic.org/datelife/reference/get_opentree_species.md)`(``ott_id ``=`` ``x``,`\
+`                         ``datelife``::`[`get_opentree_species`](https://bomeara.github.io/datelife/reference/get_opentree_species.md)`(``ott_id ``=`` ``x``,`\
 `                                              synth_tree_only ``=`` ``TRUE``)`\
 `                        ``}``)`\
 `#> ---> Obtaining taxonomic data from lineages within genus 'Elephas' with OTT id number = 541927.`\
@@ -946,4 +946,4 @@ To get species for multiple (more than one) taxon names:
 `#> Palaeoloxodon lomolinoi         Elephas maximus Schidax sp. 'squamaria' `\
 `#>                 7654246                  541928                     100`
 
-### To see how trees with branch lengths estimated from BOLD (Barcode Of Life Database) data can be made with a `datelife` workflow, check out the next tutorial vignette: [Estimating Branch Lengths](http://phylotastic.org/datelife/articles/making_bold_trees.md).
+### To see how trees with branch lengths estimated from BOLD (Barcode Of Life Database) data can be made with a `datelife` workflow, check out the next tutorial vignette: [Estimating Branch Lengths](https://bomeara.github.io/datelife/articles/making_bold_trees.md).

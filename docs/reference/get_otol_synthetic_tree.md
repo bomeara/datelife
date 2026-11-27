@@ -29,7 +29,7 @@ get_otol_synthetic_tree(
   or
   [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)
   or
-  [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md).
+  [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md).
 
 - otol_version:
 
@@ -38,13 +38,6 @@ get_otol_synthetic_tree(
 - resolve:
 
   Defaults to `TRUE`. Whether to resolve the tree at random or not.
-
-- ...:
-
-  Arguments passed on to
-  [`check_ott_input`](http://phylotastic.org/datelife/reference/check_ott_input.md)
-
-  : 
 
 ## Value
 

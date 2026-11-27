@@ -20,14 +20,14 @@ summary_matrix_to_phylo(
 - summ_matrix:
 
   Any summary patristic distance matrix, such as the ones obtained with
-  [`datelife_result_sdm_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_sdm_matrix.md)
+  [`datelife_result_sdm_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_sdm_matrix.md)
   or
-  [`datelife_result_median_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_median_matrix.md).
+  [`datelife_result_median_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_median_matrix.md).
 
 - datelife_query:
 
   A `datelifeQuery` object, usually an output of
-  [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+  [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 - target_tree:
 
@@ -70,13 +70,6 @@ summary_matrix_to_phylo(
 
   : It will use the mean of minimum age and maximum age.
 
-- ...:
-
-  Arguments passed on to
-  [`summary_matrix_to_phylo_all`](http://phylotastic.org/datelife/reference/summary_matrix_to_phylo_all.md)
-
-  : 
-
 ## Value
 
 An ultrametric phylo object.
@@ -85,4 +78,4 @@ An ultrametric phylo object.
 
 It can take a regular patristic distance matrix, but there are simpler
 methods for that implemented in
-[`patristic_matrix_to_phylo()`](http://phylotastic.org/datelife/reference/patristic_matrix_to_phylo.md).
+[`patristic_matrix_to_phylo()`](https://bomeara.github.io/datelife/reference/patristic_matrix_to_phylo.md).

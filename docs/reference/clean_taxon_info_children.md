@@ -1,4 +1,4 @@
-# Identify, extract and clean taxonomic children names from a `taxonomy_taxon_info()` output.
+# Identify, extract and clean taxonomic children names from a [`taxonomy_taxon_info()`](https://docs.ropensci.org/rotl/reference/taxonomy_taxon_info.html) output.
 
 `clean_taxon_info_children` eliminates all taxa that will give problems
 when trying to retrieve an induced subtree from Open Tree of Life.

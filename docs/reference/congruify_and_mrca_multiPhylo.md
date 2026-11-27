@@ -4,7 +4,7 @@
 source chronograms in a `multiPhylo` object, and gets nodes of target
 tree that correspond to the most recent common ancestor (mrca) of taxon
 pairs in the congruified calibrations. It calls
-[`congruify_and_mrca_phylo()`](http://phylotastic.org/datelife/reference/congruify_and_mrca_phylo.md),
+[`congruify_and_mrca_phylo()`](https://bomeara.github.io/datelife/reference/congruify_and_mrca_phylo.md),
 and
 [`phytools::findMRCA()`](https://rdrr.io/pkg/phytools/man/findMRCA.html)
 to get mrca nodes.
@@ -24,7 +24,7 @@ congruify_and_mrca_multiPhylo(phy, source_chronograms)
 - source_chronograms:
 
   A `multiPhylo` object, output of
-  [`datelife_search()`](http://phylotastic.org/datelife/reference/datelife_search.md).
+  [`datelife_search()`](https://bomeara.github.io/datelife/reference/datelife_search.md).
 
 ## Value
 

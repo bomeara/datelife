@@ -13,7 +13,7 @@ use_calibrations_each(phy = NULL, calibrations = NULL, ...)
 \item{calibrations}{A \code{calibrations} object, an output of \code{\link[=get_all_calibrations]{get_all_calibrations()}}.}
 
 \item{...}{
-  Arguments passed on to \code{\link[=use_calibrations]{use_calibrations}}
+  Arguments passed on to \code{\link{use_calibrations}}
   \describe{
     \item{\code{dating_method}}{Tree dating algorithm to use. Options are "bladj" or "pathd8"
 (Webb et al., 2008, \doi{10.1093/bioinformatics/btn358}; Britton et al., 2007,

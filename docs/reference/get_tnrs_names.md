@@ -3,7 +3,7 @@
 `make_datelife_query2` always uses TNRS (Taxonomic Name Resolution
 Service to process input taxon names, to correct misspellings and
 taxonomic name variations with
-[`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md),
+[`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md),
 a wrapper of
 [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)).
 

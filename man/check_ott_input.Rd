@@ -14,7 +14,7 @@ numeric vector of ott ids obtained with \code{\link[rotl:taxonomy_taxon_info]{ro
 \code{\link[rotl:tnrs_match_names]{rotl::tnrs_match_names()}} or \code{\link[=tnrs_match]{tnrs_match()}}.}
 
 \item{...}{
-  Arguments passed on to \code{\link[=make_datelife_query]{make_datelife_query}}
+  Arguments passed on to \code{\link{make_datelife_query}}
   \describe{
     \item{\code{use_tnrs}}{Whether to use Open Tree of Life's Taxonomic Name Resolution Service (TNRS)
 to process input taxon names. Default to \code{TRUE}, it corrects misspellings and

@@ -31,10 +31,10 @@ used for branch length estimation.}
 
 \item{chronogram}{Default to \code{TRUE}, branch lengths returned are estimated with
 \code{\link[ape:chronoMPL]{ape::chronoMPL()}}. If \code{FALSE}, branch lengths returned are estimated with
-\code{\link[phangorn:parsimony]{phangorn::acctran()}} and represent relative substitution rates.}
+\code{\link[phangorn:acctran]{phangorn::acctran()}} and represent relative substitution rates.}
 
 \item{doML}{Default to \code{FALSE}. If \code{TRUE}, it does a ML branch length optimization
-with \code{\link[phangorn:pml]{phangorn::optim.pml()}}.}
+with \code{\link[phangorn:optim.pml]{phangorn::optim.pml()}}.}
 
 \item{aligner}{A character vector indicating whether to use MAFFT or MUSCLE
 to align BOLD sequences. It is not case sensitive. Default to MUSCLE,
@@ -42,7 +42,7 @@ supported using the \href{https://bioconductor.org/packages/release/bioc/html/ms
 package from Bioconductor, which needs to be installed using \code{\link[BiocManager:install]{BiocManager::install()}}.}
 
 \item{...}{
-  Arguments passed on to \code{\link[=get_otol_synthetic_tree]{get_otol_synthetic_tree}}
+  Arguments passed on to \code{\link{get_otol_synthetic_tree}}
   \describe{
     \item{\code{resolve}}{Defaults to \code{TRUE}. Whether to resolve the tree at random or not.}
     \item{\code{ott_ids}}{If not NULL, it takes this argument and ignores input. A

@@ -20,14 +20,14 @@ summary_matrix_to_phylo_all(
 - summ_matrix:
 
   Any summary patristic distance matrix, such as the ones obtained with
-  [`datelife_result_sdm_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_sdm_matrix.md)
+  [`datelife_result_sdm_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_sdm_matrix.md)
   or
-  [`datelife_result_median_matrix()`](http://phylotastic.org/datelife/reference/datelife_result_median_matrix.md).
+  [`datelife_result_median_matrix()`](https://bomeara.github.io/datelife/reference/datelife_result_median_matrix.md).
 
 - datelife_query:
 
   A `datelifeQuery` object, usually an output of
-  [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+  [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 - target_tree:
 
@@ -43,7 +43,7 @@ summary_matrix_to_phylo_all(
 - ...:
 
   Arguments passed on to
-  [`get_otol_synthetic_tree`](http://phylotastic.org/datelife/reference/get_otol_synthetic_tree.md)
+  [`get_otol_synthetic_tree`](https://bomeara.github.io/datelife/reference/get_otol_synthetic_tree.md)
 
   `otol_version`
 
@@ -65,7 +65,7 @@ summary_matrix_to_phylo_all(
     or
     [`rotl::tnrs_match_names()`](https://docs.ropensci.org/rotl/reference/tnrs_match_names.html)
     or
-    [`tnrs_match()`](http://phylotastic.org/datelife/reference/tnrs_match.md).
+    [`tnrs_match()`](https://bomeara.github.io/datelife/reference/tnrs_match.md).
 
 ## Value
 

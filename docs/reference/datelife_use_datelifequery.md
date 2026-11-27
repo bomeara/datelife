@@ -2,12 +2,12 @@
 
 `datelife_use` gets secondary calibrations available for any pair of
 given taxon names, mined from the
-[opentree_chronograms](http://phylotastic.org/datelife/reference/opentree_chronograms.md)
+[opentree_chronograms](https://bomeara.github.io/datelife/reference/opentree_chronograms.md)
 object, congruifies them, and uses them to date a given tree topology
 with the algorithm defined in `dating_method`. If no tree topology is
 provided, it will attempt to get one for the given taxon names from Open
 Tree of Life synthetic tree, using
-[`make_bold_otol_tree()`](http://phylotastic.org/datelife/reference/make_bold_otol_tree.md).
+[`make_bold_otol_tree()`](https://bomeara.github.io/datelife/reference/make_bold_otol_tree.md).
 
 ## Usage
 
@@ -24,7 +24,7 @@ datelife_use_datelifequery(
 - datelife_query:
 
   A `datelifeQuery` object, usually an output of
-  [`make_datelife_query()`](http://phylotastic.org/datelife/reference/make_datelife_query.md).
+  [`make_datelife_query()`](https://bomeara.github.io/datelife/reference/make_datelife_query.md).
 
 - dating_method:
 
@@ -51,12 +51,12 @@ time.
 If `phy` has no branch lengths, `dating_method` is ignores, and the
 function applies secondary calibrations to date the tree with the BLADJ
 algorithm. See
-[`make_bladj_tree()`](http://phylotastic.org/datelife/reference/make_bladj_tree.md)
+[`make_bladj_tree()`](https://bomeara.github.io/datelife/reference/make_bladj_tree.md)
 and
-[`use_calibrations_bladj()`](http://phylotastic.org/datelife/reference/use_calibrations_bladj.md).
+[`use_calibrations_bladj()`](https://bomeara.github.io/datelife/reference/use_calibrations_bladj.md).
 If `phy` has branch lengths, the function can use the PATHd8 algorithm.
 See
-[`use_calibrations_pathd8()`](http://phylotastic.org/datelife/reference/use_calibrations_pathd8.md).
+[`use_calibrations_pathd8()`](https://bomeara.github.io/datelife/reference/use_calibrations_pathd8.md).
 
 ## More
 

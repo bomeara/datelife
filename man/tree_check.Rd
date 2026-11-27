@@ -11,7 +11,7 @@ tree_check(tree = NULL, ...)
 \item{tree}{A tree either as a newick character string or as a \code{phylo} object.}
 
 \item{...}{
-  Arguments passed on to \code{\link[=phylo_check]{phylo_check}}
+  Arguments passed on to \code{\link{phylo_check}}
   \describe{
     \item{\code{brlen}}{Boolean. If \code{TRUE} it checks if \code{phylo} object has branch lengths.}
     \item{\code{dated}}{Boolean. If \code{TRUE} it checks if \code{phylo} object is ultrametric.}

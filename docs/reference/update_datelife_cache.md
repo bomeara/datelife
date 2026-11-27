@@ -1,7 +1,7 @@
 # Create an updated OpenTree chronograms database object
 
 The function calls
-[`get_opentree_chronograms()`](http://phylotastic.org/datelife/reference/get_opentree_chronograms.md)
+[`get_opentree_chronograms()`](https://bomeara.github.io/datelife/reference/get_opentree_chronograms.md)
 to update the OpenTree chronograms database cached in datelife. It has
 the option to write the updated object as an .Rdata file, that will be
 independent of the `opentree_chronograms` data object that you can load
@@ -48,7 +48,7 @@ update_datelife_cache(
 - ...:
 
   Arguments passed on to
-  [`get_opentree_chronograms`](http://phylotastic.org/datelife/reference/get_opentree_chronograms.md)
+  [`get_opentree_chronograms`](https://bomeara.github.io/datelife/reference/get_opentree_chronograms.md)
 
   `max_tree_count`
 
