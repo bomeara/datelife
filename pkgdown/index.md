@@ -69,11 +69,11 @@ the website is not live at the moment, apologies.
 ## Documentation topics:
 
 - [Local installation](#local-installation-of-the-datelife-r-package)
-- [Getting started](https://bomeara.github.io/datelife/docs/articles/Getting_started_with_datelife.html)
-- [Case Study: the true finches](https://bomeara.github.io/datelife/docs/articles/fringiliidae.html)
-- [Making a `datelife` query](https://bomeara.github.io/datelife/docs/articles/make_datelife_query.html)
+- [Getting started](https://bomeara.github.io/datelife/articles/Getting_started_with_datelife.html)
+- [Case Study: the true finches](https://bomeara.github.io/datelife/articles/fringiliidae.html)
+- [Making a `datelife` query](https://bomeara.github.io/datelife/articles/make_datelife_query.html)
 - [Estimating initial branch
-  lengths](https://bomeara.github.io/datelife/docs/articles/making_bold_trees.html)
+  lengths](https://bomeara.github.io/datelife/articles/making_bold_trees.html)
 - [Function documentation](https://bomeara.github.io/datelife/docs/reference/index.html)
 
 ## Local installation of the `datelife` R package
